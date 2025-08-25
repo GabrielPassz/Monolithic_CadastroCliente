@@ -1,0 +1,8 @@
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\bin\Debug\MonoliticoCadastroCliente.exe.config
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\bin\Debug\MonoliticoCadastroCliente.exe
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\bin\Debug\MonoliticoCadastroCliente.pdb
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\obj\Debug\MonoliticoCadastroCliente.csproj.AssemblyReference.cache
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\obj\Debug\MonoliticoCadastroCliente.csproj.CoreCompileInputs.cache
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\obj\Debug\MonoliticoCadastroCliente.exe
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\obj\Debug\MonoliticoCadastroCliente.pdb
+D:\Minhas Práticas Off\Aprendizado-C_Sharp\POO2S\MonoliticoCadastroCliente\obj\Debug\MonoliticoCadastroCliente.exe.config
